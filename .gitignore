@@ -1,0 +1,41 @@
+# Downloaded data and generated experiment outputs
+/experiments/data/steamreviews/
+/data/
+/outputs/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Generated model files and cleaning caches
+*.pt
+*.pt.partial
+*.pth
+*.joblib
+*.pkl
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Logs, temporary files, and editor swap files
+*.log
+*.tmp
+*.partial
+*.swp
+*.swo
+*~
+
+# Local configuration and operating system files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
